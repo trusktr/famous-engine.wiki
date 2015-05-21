@@ -1,5 +1,3 @@
-# Git Workflow
-
 ## Branching Strategy
 
 There are only two branches on Famous/engine, "master" and "develop".  Local work should be done on private forks.  If collaboration between two or more teammembers is needed, they should each have their own forks and be continually rebasing off of each other.  When ready, submit pull requests to "develop" for a code review.  Once code has been reviewed and accepted it will be merged into "develop".
